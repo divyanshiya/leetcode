@@ -5,10 +5,12 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/divyanshiya/leetcode/tree/master/0098-validate-binary-search-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/divyanshiya/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/divyanshiya/leetcode/tree/master/0098-validate-binary-search-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/divyanshiya/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -17,4 +19,13 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/divyanshiya/leetcode/tree/master/0098-validate-binary-search-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/divyanshiya/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Binary Lifting
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/divyanshiya/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/divyanshiya/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 <!---LeetCode Topics End-->
